@@ -1,0 +1,17 @@
+.hero {
+  background-color: #343a40;
+  padding: 50px 0;
+}
+
+.recipe-card {
+  cursor: pointer;
+}
+
+.recipe-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.recipe-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
