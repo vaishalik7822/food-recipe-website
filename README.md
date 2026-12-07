@@ -44,8 +44,7 @@ food-recipe-website/
 Built while learning web development, with help from AI tools. I studied the code and made changes to understand how it works.
 
 ## Live Demo
-
-Add your Netlify link here.
+https://food-websitee02.netlify.app/
 
 ## Author
 
